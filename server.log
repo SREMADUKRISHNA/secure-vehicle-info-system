@@ -1,0 +1,7 @@
+INFO:     Started server process [4943]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:39968 - "GET /vehicle/ZZ99ZZ9999 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:39984 - "GET /vehicle/TN37AB1234 HTTP/1.1" 200 OK
+INFO:     Shutting down
